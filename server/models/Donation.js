@@ -1,28 +1,33 @@
 import mongoose from 'mongoose';
+
+export const DONATION_STATUSES = ['Pending', 'Payment Confirmed', 'Cancelled'];
+
 const donationSchema = new mongoose.Schema(
   {
     donorName: {
       type: String,
       required: [true, 'Donor name is required'],
       trim: true,
+      minlength: [2, 'Donor name must be at least 2 characters'],
       maxlength: [100, 'Name cannot exceed 100 characters']
     },
     email: {
       type: String,
-      required: [true, 'Email is required'],
       lowercase: true,
       trim: true,
-      match: [/^\w+([.-]?\w+)*@\w+([.-]?\w+)*(\.\w{2,3})+$/, 'Please provide a valid email']
+      default: ''
     },
     phone: {
       type: String,
       trim: true,
-      default: ''
+      default: '',
+      maxlength: [20, 'Phone number cannot exceed 20 characters']
     },
     amount: {
       type: Number,
       required: [true, 'Donation amount is required'],
-      min: [1, 'Donation amount must be at least 1']
+      min: [1, 'Donation amount must be at least ₹1'],
+      max: [10000000, 'Donation amount exceeds allowed single-request limit']
     },
     currency: {
       type: String,
@@ -35,20 +40,23 @@ const donationSchema = new mongoose.Schema(
     },
     causeTitle: {
       type: String,
-      default: 'General NGO Fund'
+      default: 'General NGO Fund',
+      trim: true,
+      maxlength: [200, 'Cause title cannot exceed 200 characters']
     },
     paymentMethod: {
       type: String,
-      default: 'Demonstration / Future Razorpay-Stripe Gateway'
+      default: 'WhatsApp Donation Request'
     },
     paymentStatus: {
       type: String,
-      enum: ['pending', 'successful', 'failed'],
-      default: 'pending'
+      enum: ['Pending', 'Payment Confirmed', 'Cancelled', 'pending', 'successful', 'failed'],
+      default: 'Pending'
     },
     transactionId: {
       type: String,
-      default: () => `SEVA-${Date.now()}-${Math.floor(1000 + Math.random() * 9000)}`
+      default: () => `SEVA-WA-${Date.now()}-${Math.floor(1000 + Math.random() * 9000)}`,
+      index: true
     },
     isAnonymous: {
       type: Boolean,
@@ -59,12 +67,34 @@ const donationSchema = new mongoose.Schema(
       trim: true,
       maxlength: [500, 'Message cannot exceed 500 characters'],
       default: ''
+    },
+    adminNotes: {
+      type: String,
+      trim: true,
+      maxlength: [500, 'Admin notes cannot exceed 500 characters'],
+      default: ''
+    },
+    confirmedAt: {
+      type: Date,
+      default: null
+    },
+    confirmedBy: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: 'Admin',
+      default: null
+    },
+    cancelledAt: {
+      type: Date,
+      default: null
     }
   },
   {
     timestamps: true
   }
 );
+
+donationSchema.index({ createdAt: -1 });
+donationSchema.index({ paymentStatus: 1 });
 
 const Donation = mongoose.models.Donation || mongoose.model('Donation', donationSchema);
 

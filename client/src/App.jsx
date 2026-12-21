@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter, Routes, Route, Outlet, ScrollRestoration } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
 import { LanguageProvider } from './context/LanguageContext';
+import SeoHead from './components/common/SeoHead';
 
 // Layouts
 import Navbar from './components/layout/Navbar';
@@ -16,7 +17,6 @@ import CauseDetails from './pages/CauseDetails';
 import Programs from './pages/Programs';
 import Events from './pages/Events';
 import EventDetails from './pages/EventDetails';
-import Gallery from './pages/Gallery';
 import Volunteer from './pages/Volunteer';
 import Donate from './pages/Donate';
 import Contact from './pages/Contact';
@@ -26,7 +26,6 @@ import AdminLogin from './pages/admin/AdminLogin';
 import AdminDashboard from './pages/admin/AdminDashboard';
 import AdminCauses from './pages/admin/AdminCauses';
 import AdminEvents from './pages/admin/AdminEvents';
-import AdminGallery from './pages/admin/AdminGallery';
 import AdminVolunteers from './pages/admin/AdminVolunteers';
 import AdminDonations from './pages/admin/AdminDonations';
 import AdminMessages from './pages/admin/AdminMessages';
@@ -47,6 +46,7 @@ function App() {
     <LanguageProvider>
       <AuthProvider>
         <BrowserRouter>
+          <SeoHead />
           <Routes>
             {/* Public Routes */}
             <Route element={<PublicLayout />}>
@@ -57,7 +57,6 @@ function App() {
               <Route path="/programs" element={<Programs />} />
               <Route path="/events" element={<Events />} />
               <Route path="/events/:id" element={<EventDetails />} />
-              <Route path="/gallery" element={<Gallery />} />
               <Route path="/volunteer" element={<Volunteer />} />
               <Route path="/donate" element={<Donate />} />
               <Route path="/contact" element={<Contact />} />
@@ -71,7 +70,6 @@ function App() {
               <Route path="dashboard" element={<AdminDashboard />} />
               <Route path="causes" element={<AdminCauses />} />
               <Route path="events" element={<AdminEvents />} />
-              <Route path="gallery" element={<AdminGallery />} />
               <Route path="volunteers" element={<AdminVolunteers />} />
               <Route path="donations" element={<AdminDonations />} />
               <Route path="messages" element={<AdminMessages />} />

@@ -5,7 +5,6 @@ import Cause from '../models/Cause.js';
 import Event from '../models/Event.js';
 import Volunteer from '../models/Volunteer.js';
 import Donation from '../models/Donation.js';
-import GalleryImage from '../models/GalleryImage.js';
 import Testimonial from '../models/Testimonial.js';
 import ContactMessage from '../models/ContactMessage.js';
 
@@ -196,87 +195,7 @@ export const seedDatabase = async () => {
       console.log(`[Seeder] Seeded ${eventsData.length} events`);
     }
 
-    // 4. Seed Gallery Images if empty
-    const galleryCount = await GalleryImage.countDocuments();
-    if (galleryCount === 0) {
-      const galleryData = [
-        {
-          title: 'Community Health Camp',
-          category: 'Healthcare',
-          caption: 'An initiative focused on promoting health awareness and encouraging access to basic healthcare services within the community.',
-          imageUrl: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Health Awareness Program',
-          category: 'Healthcare',
-          caption: 'Volunteers participating in a community health awareness activity.',
-          imageUrl: 'https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Community Food Distribution',
-          category: 'Food Distribution',
-          caption: 'A community support activity focused on sharing essential food resources with people who may need assistance.',
-          imageUrl: 'https://images.unsplash.com/photo-1593113512632-0544f8f4a395?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Educational Support Initiative',
-          category: 'Education',
-          caption: 'A community-focused activity encouraging children through learning support, mentorship and educational guidance.',
-          imageUrl: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Community Clean-Up Drive',
-          category: 'Environment',
-          caption: 'Local volunteers taking charge of neighborhood cleanliness and environmental hygiene.',
-          imageUrl: 'https://images.unsplash.com/photo-1618477461853-cf6ed80fbfc9?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Tree Plantation Activity',
-          category: 'Environment',
-          caption: 'An environmental initiative encouraging community participation in creating greener and healthier surroundings.',
-          imageUrl: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Women Empowerment Workshop',
-          category: 'Women Empowerment',
-          caption: 'Skill development and vocational training sessions aimed at financial independence.',
-          imageUrl: 'https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Rural Community Outreach',
-          category: 'Community Service',
-          caption: 'Engaging with rural communities to understand their needs and provide sustained grassroots support.',
-          imageUrl: 'https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Blood Donation Awareness',
-          category: 'Healthcare',
-          caption: 'Encouraging voluntary blood donation to save lives in critical emergencies.',
-          imageUrl: 'https://images.unsplash.com/photo-1615461066841-6116e61058f4?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        },
-        {
-          title: 'Community Service Activity',
-          category: 'Community Service',
-          caption: 'Youth volunteers collaborating to rebuild and support local infrastructure.',
-          imageUrl: 'https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80',
-          featured: true
-        }
-      ];
-
-      await GalleryImage.insertMany(galleryData);
-      console.log(`[Seeder] Seeded ${galleryData.length} gallery images`);
-    }
-
-    // 5. Seed Testimonials if empty
+    // 4. Seed Testimonials if empty
     const testimonialCount = await Testimonial.countDocuments();
     if (testimonialCount === 0) {
       const testimonialData = [
@@ -310,22 +229,9 @@ export const seedDatabase = async () => {
       console.log(`[Seeder] Seeded ${testimonialData.length} testimonials`);
     }
 
-    // 6. Seed a sample donation if none exist
-    const donationCount = await Donation.countDocuments();
-    if (donationCount === 0) {
-      await Donation.create({
-        donorName: 'Rahul Verma',
-        email: 'rahul.supporter@example.com',
-        phone: '+91 9876543210',
-        amount: 2500,
-        causeTitle: 'Quality Primary Education for Slum & Rural Children',
-        paymentMethod: 'Test Simulation (Razorpay/Stripe Integration Ready)',
-        paymentStatus: 'successful',
-        isAnonymous: false,
-        message: 'Wishing the best for the children!'
-      });
-      console.log('[Seeder] Seeded sample donation record');
-    }
+    // 6. Do NOT seed fake payment confirmations or fake donation statistics.
+    // Real donation requests submitted via the WhatsApp form are saved as 'Pending'
+    // and only marked 'Payment Confirmed' after independent admin verification.
 
     // 7. Seed sample volunteer if none exist
     const volunteerCount = await Volunteer.countDocuments();

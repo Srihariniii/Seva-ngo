@@ -136,20 +136,6 @@ export const Contact = () => {
 
                 <div className="flex items-start space-x-3">
                   <div className="w-8 h-8 rounded-lg bg-[#E9F1EB] text-[#2F5237] flex items-center justify-center shrink-0 mt-0.5">
-                    <Phone className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <strong className="block text-stone-900 font-semibold">
-                      {t('nav.helpline', 'Helpline')}
-                    </strong>
-                    <a href="tel:+919443210987" className="text-stone-700 hover:text-[#2F5237] font-mono">
-                      +91 94432 10987
-                    </a>
-                  </div>
-                </div>
-
-                <div className="flex items-start space-x-3">
-                  <div className="w-8 h-8 rounded-lg bg-[#E9F1EB] text-[#2F5237] flex items-center justify-center shrink-0 mt-0.5">
                     <Mail className="w-4 h-4" />
                   </div>
                   <div>
@@ -281,7 +267,7 @@ export const Contact = () => {
                       <input
                         type="tel"
                         name="phone"
-                        placeholder="e.g. +91 94432 10987"
+                        placeholder="e.g. +91 9XXXXXXXXX"
                         value={formData.phone}
                         onChange={handleChange}
                         className="input-field text-sm"

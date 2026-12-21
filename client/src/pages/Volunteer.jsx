@@ -212,7 +212,7 @@ export const Volunteer = () => {
                         type="tel"
                         name="phone"
                         required
-                        placeholder="e.g. +91 94432 10987"
+                        placeholder="e.g. +91 9XXXXXXXXX"
                         value={formData.phone}
                         onChange={handleChange}
                         className="input-field text-sm"
@@ -384,8 +384,8 @@ export const Volunteer = () => {
               <div className="pt-3 border-t border-stone-200 text-xs text-stone-500">
                 <p>
                   {isTamil
-                    ? 'கேள்விகள் உள்ளதா? எங்களை அழைக்கவும்: +91 94432 10987'
-                    : 'Have questions? Call our volunteer cell: +91 94432 10987'}
+                    ? 'கேள்விகள் உள்ளதா? தொடர்பு பக்கத்தின் வழியாக எங்களுக்கு செய்தி அனுப்பலாம்.'
+                    : 'Have questions? Reach out to our volunteer cell via the Contact page.'}
                 </p>
               </div>
             </div>

@@ -6,7 +6,6 @@ import {
   Users,
   DollarSign,
   MessageSquare,
-  Image,
   ArrowRight,
   TrendingUp,
   Clock,
@@ -71,9 +70,9 @@ export const AdminDashboard = () => {
       link: '/admin/volunteers'
     },
     {
-      title: 'Total Raised (Demo/Sim)',
+      title: 'Confirmed Donations',
       val: `₹${Number(summary.totalDonationAmount || 0).toLocaleString('en-IN')}`,
-      sub: `${summary.totalDonationsCount || 0} total logs`,
+      sub: `${summary.pendingDonationsCount || 0} pending • ${summary.totalDonationsCount || 0} total`,
       icon: DollarSign,
       color: 'bg-amber-50 text-amber-700',
       link: '/admin/donations'
@@ -85,14 +84,6 @@ export const AdminDashboard = () => {
       icon: MessageSquare,
       color: 'bg-rose-50 text-rose-700',
       link: '/admin/messages'
-    },
-    {
-      title: 'Gallery Media',
-      val: summary.totalGalleryImages || 0,
-      sub: 'Photos stored',
-      icon: Image,
-      color: 'bg-purple-50 text-purple-700',
-      link: '/admin/gallery'
     }
   ];
 
@@ -126,7 +117,7 @@ export const AdminDashboard = () => {
       </div>
 
       {/* Metric Cards Grid */}
-      <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4">
+      <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
         {metricCards.map((card) => {
           const Icon = card.icon;
           return (
@@ -159,7 +150,7 @@ export const AdminDashboard = () => {
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <h3 className="text-base font-bold text-slate-900 flex items-center space-x-2">
               <DollarSign className="w-4 h-4 text-seva-600" />
-              <span>Recent Donation Orders</span>
+              <span>Recent Donation Requests</span>
             </h3>
             <Link to="/admin/donations" className="text-xs font-bold text-seva-700 hover:text-seva-800">
               View All

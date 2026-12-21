@@ -5,7 +5,6 @@ import {
   LayoutDashboard,
   HeartHandshake,
   Calendar,
-  Image,
   Users,
   DollarSign,
   MessageSquare,
@@ -45,7 +44,6 @@ export const AdminLayout = () => {
     { name: 'Dashboard', path: '/admin/dashboard', icon: LayoutDashboard },
     { name: 'Causes', path: '/admin/causes', icon: HeartHandshake },
     { name: 'Events', path: '/admin/events', icon: Calendar },
-    { name: 'Gallery', path: '/admin/gallery', icon: Image },
     { name: 'Volunteers', path: '/admin/volunteers', icon: Users },
     { name: 'Donations', path: '/admin/donations', icon: DollarSign },
     { name: 'Messages', path: '/admin/messages', icon: MessageSquare }

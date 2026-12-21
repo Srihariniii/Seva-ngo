@@ -79,19 +79,12 @@ export const volunteersApi = {
 };
 
 export const donationsApi = {
+  getConfig: () => api.get('/donations/config'),
+  getAdminConfig: () => api.get('/donations/admin-config'),
   create: (data) => api.post('/donations', data),
   getAll: (params) => api.get('/donations', { params }),
   getById: (id) => api.get(`/donations/${id}`),
   updateStatus: (id, data) => api.put(`/donations/${id}`, data)
-};
-
-export const galleryApi = {
-  getAll: (params) => api.get('/gallery', { params }),
-  upload: (formData) =>
-    api.post('/gallery', formData, {
-      headers: formData instanceof FormData ? { 'Content-Type': 'multipart/form-data' } : {}
-    }),
-  delete: (id) => api.delete(`/gallery/${id}`)
 };
 
 export const contactApi = {
