@@ -78,17 +78,17 @@ export const Navbar = () => {
               <Link
                 to="/"
                 className="flex items-center gap-3 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B3A29] rounded-lg"
-                aria-label="Seva NGO Home"
+                aria-label="RIDO Home"
               >
                 <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#1B3A29] text-white flex items-center justify-center shrink-0">
                   <Heart className="w-4 h-4 sm:w-5 sm:h-5 fill-white text-white" />
                 </div>
                 <div className="flex flex-col">
                   <span className="text-lg sm:text-xl font-extrabold tracking-tight text-[#1B3A29] leading-none">
-                    Seva <span className="text-[#C2522B]">NGO</span>
+                    RIDO
                   </span>
                   <span className="text-[11px] text-[#6B6258] font-medium mt-0.5 leading-none">
-                    {isTamil ? 'தமிழ்நாடு மக்கள் சேவை' : 'Community Service Trust'}
+                    {isTamil ? 'ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்' : 'Rural Integrated Development Organisation'}
                   </span>
                 </div>
               </Link>
@@ -199,7 +199,7 @@ export const Navbar = () => {
                 <Heart className="w-4 h-4 fill-white" />
               </div>
               <span className="font-extrabold text-lg text-[#1B3A29]">
-                Seva <span className="text-[#C2522B]">NGO</span>
+                RIDO
               </span>
             </div>
             <button

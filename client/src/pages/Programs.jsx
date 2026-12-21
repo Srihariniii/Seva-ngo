@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   BookOpen,
@@ -106,7 +106,7 @@ export const Programs = () => {
               Our Programs & Field Initiatives
             </h1>
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
-              Every initiative at Seva NGO is designed for high tangible impact, close community oversight, and enduring human dignity.
+              Every initiative at RIDO is designed for high tangible impact, close community oversight, and enduring human dignity.
             </p>
           </div>
         </div>

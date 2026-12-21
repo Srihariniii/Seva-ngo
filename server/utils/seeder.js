@@ -15,9 +15,9 @@ export const seedDatabase = async () => {
     console.log('[Seeder] Checking and seeding database records...');
 
     // 1. Seed Admin
-    const adminEmail = process.env.ADMIN_EMAIL || 'admin@sevango.org';
+    const adminEmail = process.env.ADMIN_EMAIL || 'seva2@rediffmail.com';
     const adminPassword = process.env.ADMIN_PASSWORD || 'Admin@12345';
-    const adminName = 'Seva NGO Administrator';
+    const adminName = 'RIDO Administrator';
 
     let existingAdmin = await Admin.findOne({ email: adminEmail.toLowerCase() });
     if (!existingAdmin) {
@@ -203,7 +203,7 @@ export const seedDatabase = async () => {
           name: 'Sunita Sharma',
           role: 'Community Volunteer & Teacher',
           location: 'Delhi NCR',
-          message: 'Volunteering with Seva NGO has been one of the most fulfilling experiences of my life. Seeing children who struggled with basic letters read whole books with confidence makes every weekend worth it.',
+          message: 'Volunteering with RIDO has been one of the most fulfilling experiences of my life. Seeing children who struggled with basic letters read whole books with confidence makes every weekend worth it.',
           rating: 5,
           featured: true
         },
@@ -219,7 +219,7 @@ export const seedDatabase = async () => {
           name: 'Ananya Deshmukh',
           role: 'Monthly Sustaining Donor',
           location: 'Bengaluru',
-          message: 'I value knowing where every rupee goes. Seva NGO consistently provides transparent updates and real stories of the individuals they support.',
+          message: 'I value knowing where every rupee goes. RIDO consistently provides transparent updates and real stories of the individuals they support.',
           rating: 5,
           featured: true
         }

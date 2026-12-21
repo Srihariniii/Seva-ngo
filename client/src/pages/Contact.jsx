@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import {
   Mail,
   Phone,
@@ -97,7 +97,7 @@ export const Contact = () => {
               <span>{t('contact.headerPre', 'We Are Here For You')}</span>
             </span>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-stone-900 tracking-tight">
-              {t('contact.headerTitle', 'Contact Seva NGO')}
+              {t('contact.headerTitle', 'Contact RIDO')}
             </h1>
             <p className="text-sm sm:text-base text-stone-600 leading-relaxed font-normal">
               {t(
@@ -129,7 +129,7 @@ export const Contact = () => {
                       {isTamil ? 'மைய அலுவலகம்' : 'Field Office'}
                     </strong>
                     <span className="text-stone-600">
-                      {t('contact.addressVal', 'Seva NGO Field Office, Tamil Nadu, India')}
+                      {t('contact.addressVal', 'RIDO Field Office, Tamil Nadu, India')}
                     </span>
                   </div>
                 </div>
@@ -142,8 +142,8 @@ export const Contact = () => {
                     <strong className="block text-stone-900 font-semibold">
                       {isTamil ? 'மின்னஞ்சல்' : 'Email'}
                     </strong>
-                    <a href="mailto:contact@sevango.org" className="text-stone-700 hover:text-[#2F5237]">
-                      contact@sevango.org
+                    <a href="mailto:seva2@rediffmail.com" className="text-stone-700 hover:text-[#2F5237]">
+                      seva2@rediffmail.com
                     </a>
                   </div>
                 </div>

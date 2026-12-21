@@ -95,7 +95,7 @@ app.get('/api/health', (req, res) => {
 
   res.json({
     status: 'ok',
-    service: 'Seva NGO REST API',
+    service: 'RIDO REST API',
     uptime: `${Math.floor(process.uptime())} seconds`,
     timestamp: new Date().toISOString(),
     environment: process.env.NODE_ENV || 'development',
@@ -119,7 +119,7 @@ app.use('/api/stats', statsRoutes);
 // Root route
 app.get('/', (req, res) => {
   res.json({
-    message: 'Welcome to Seva NGO API Services',
+    message: 'Welcome to RIDO API Services',
     healthCheck: '/api/health',
     documentation: 'See README.md for endpoint specifications'
   });
@@ -133,7 +133,7 @@ const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
   console.log(`=========================================`);
-  console.log(` Seva NGO API Server active on port ${PORT}`);
+  console.log(` RIDO API Server active on port ${PORT}`);
   console.log(` Mode: ${process.env.NODE_ENV || 'development'}`);
   console.log(` Health check: http://localhost:${PORT}/api/health`);
   console.log(`=========================================`);

@@ -43,7 +43,7 @@ export const AdminLogin = () => {
   };
 
   const handleFillDemo = () => {
-    setEmail('admin@sevango.org');
+    setEmail('seva2@rediffmail.com');
     setPassword('Admin@12345');
     setError('');
   };
@@ -56,7 +56,7 @@ export const AdminLogin = () => {
           className="inline-flex items-center space-x-1.5 text-xs font-semibold text-slate-400 hover:text-white transition-colors mb-2"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>Back to Seva NGO Public Site</span>
+          <span>Back to RIDO Public Site</span>
         </Link>
 
         <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-seva-600 to-emerald-500 flex items-center justify-center text-white mx-auto shadow-xl shadow-seva-600/30">
@@ -66,7 +66,7 @@ export const AdminLogin = () => {
           Admin Portal
         </h2>
         <p className="text-xs text-slate-400">
-          Seva NGO Control Center &bull; Secure JWT Authentication
+          RIDO Control Center &bull; Secure JWT Authentication
         </p>
       </div>
 
@@ -89,7 +89,7 @@ export const AdminLogin = () => {
                 <input
                   type="email"
                   required
-                  placeholder="admin@sevango.org"
+                  placeholder="seva2@rediffmail.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   className="input-field pl-10 text-sm"
@@ -134,7 +134,7 @@ export const AdminLogin = () => {
               <span>Autofill Default Admin Credentials</span>
             </button>
             <p className="text-[11px] text-slate-400 mt-2 font-mono">
-              admin@sevango.org / Admin@12345
+              seva2@rediffmail.com / Admin@12345
             </p>
           </div>
         </div>

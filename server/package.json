@@ -1,7 +1,7 @@
 {
   "name": "seva-ngo-server",
   "version": "1.0.0",
-  "description": "Backend API for Seva NGO",
+  "description": "Backend API for RIDO (Rural Integrated Development Organisation)",
   "main": "server.js",
   "type": "module",
   "scripts": {

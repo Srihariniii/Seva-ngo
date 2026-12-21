@@ -1,4 +1,4 @@
-import Event from '../models/Event.js';
+﻿import Event from '../models/Event.js';
 import { uploadToCloudinary, deleteFromCloudinary } from '../config/cloudinary.js';
 
 // @desc    Get all events
@@ -143,7 +143,7 @@ export const createEvent = async (req, res, next) => {
       time: time || '10:00 AM - 02:00 PM',
       location,
       category: category || 'Community Drive',
-      organizer: organizer || 'Seva NGO Volunteers',
+      organizer: organizer || 'RIDO Volunteers',
       registrationInfo: registrationInfo || 'Open to all community members and registered volunteers.',
       capacity: Number(capacity) || 100,
       image: imageUrl,

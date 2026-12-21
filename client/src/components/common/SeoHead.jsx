@@ -1,48 +1,48 @@
-import { useEffect } from 'react';
+﻿import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
 const SITE_URL = 'https://www.sevangofoundation.org';
 
 const ROUTE_META = {
   '/': {
-    title: 'Seva NGO | Community Service, Education & Welfare in Tamil Nadu',
+    title: 'RIDO | Community Service, Education & Welfare in Tamil Nadu',
     description:
-      'Seva NGO is a registered non-profit trust in Tamil Nadu supporting education, nutritious meal drives, community healthcare, and volunteer action.'
+      'RIDO is a registered non-profit trust in Tamil Nadu supporting education, nutritious meal drives, community healthcare, and volunteer action.'
   },
   '/about': {
-    title: 'About Us | Seva NGO Tamil Nadu',
+    title: 'About Us | RIDO Tamil Nadu',
     description:
-      'Learn about Seva NGO’s mission, vision, values, and grassroots community service journey in Tamil Nadu.'
+      'Learn about RIDO’s mission, vision, values, and grassroots community service journey in Tamil Nadu.'
   },
   '/causes': {
-    title: 'Our Activities & Causes | Seva NGO',
+    title: 'Our Activities & Causes | RIDO',
     description:
-      'Explore Seva NGO’s active community causes in education, nutrition relief, healthcare outreach, and volunteer welfare.'
+      'Explore RIDO’s active community causes in education, nutrition relief, healthcare outreach, and volunteer welfare.'
   },
   '/programs': {
-    title: 'Programs | Seva NGO',
+    title: 'Programs | RIDO',
     description:
-      'Discover Seva NGO’s ongoing community programs supporting children, elders, and families across Tamil Nadu.'
+      'Discover RIDO’s ongoing community programs supporting children, elders, and families across Tamil Nadu.'
   },
   '/events': {
-    title: 'Events & Drives | Seva NGO',
+    title: 'Events & Drives | RIDO',
     description:
-      'Join upcoming Seva NGO health camps, food distribution drives, education kits, and tree plantation events.'
+      'Join upcoming RIDO health camps, food distribution drives, education kits, and tree plantation events.'
   },
   '/volunteer': {
-    title: 'Become a Volunteer | Seva NGO',
+    title: 'Become a Volunteer | RIDO',
     description:
-      'Register to volunteer with Seva NGO in education, community nutrition, healthcare camps, and local outreach.'
+      'Register to volunteer with RIDO in education, community nutrition, healthcare camps, and local outreach.'
   },
   '/donate': {
-    title: 'Donate Now via WhatsApp | Seva NGO',
+    title: 'Donate Now via WhatsApp | RIDO',
     description:
-      'Submit a donation request via WhatsApp to support Seva NGO’s education, meal relief, and healthcare initiatives.'
+      'Submit a donation request via WhatsApp to support RIDO’s education, meal relief, and healthcare initiatives.'
   },
   '/contact': {
-    title: 'Contact Us | Seva NGO',
+    title: 'Contact Us | RIDO',
     description:
-      'Get in touch with Seva NGO for volunteering, donations, field visits, or community partnership inquiries.'
+      'Get in touch with RIDO for volunteering, donations, field visits, or community partnership inquiries.'
   }
 };
 
@@ -64,10 +64,10 @@ export const SeoHead = () => {
     const cleanPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '');
     const meta = ROUTE_META[cleanPath] || {
       title: isAdmin
-        ? 'Admin Portal | Seva NGO'
-        : 'Seva NGO | Community Service in Tamil Nadu',
+        ? 'Admin Portal | RIDO'
+        : 'RIDO | Community Service in Tamil Nadu',
       description:
-        'Seva NGO supports education, nutrition, healthcare, and volunteer welfare across Tamil Nadu.'
+        'RIDO supports education, nutrition, healthcare, and volunteer welfare across Tamil Nadu.'
     };
 
     document.title = meta.title;

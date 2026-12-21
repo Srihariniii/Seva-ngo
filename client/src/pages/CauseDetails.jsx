@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import {
   Heart,
@@ -262,7 +262,7 @@ export const CauseDetails = () => {
               <div className="pt-5 border-t border-stone-200 flex items-center justify-between">
                 <div className="flex items-center space-x-2 text-xs text-stone-500 font-medium">
                   <ShieldCheck className="w-4 h-4 text-[#2F5237]" />
-                  <span>Verified Seva NGO Community Initiative</span>
+                  <span>Verified RIDO Community Initiative</span>
                 </div>
                 <button
                   onClick={handleShare}

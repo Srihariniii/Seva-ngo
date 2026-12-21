@@ -22,8 +22,8 @@ export const Footer = () => {
       icon: MessageCircle
     },
     {
-      label: isTamil ? 'மின்னஞ்சல்' : 'Email Seva NGO',
-      href: 'mailto:contact@sevango.org',
+      label: isTamil ? 'மின்னஞ்சல்' : 'Email RIDO',
+      href: 'mailto:seva2@rediffmail.com',
       isInternal: false,
       icon: Mail
     },
@@ -47,10 +47,10 @@ export const Footer = () => {
               </div>
               <div className="flex flex-col">
                 <span className="text-xl font-extrabold text-white tracking-tight leading-none">
-                  Seva <span className="text-[#E48666]">NGO</span>
+                  RIDO
                 </span>
                 <span className="text-[11px] text-[#C4CEC6] font-medium mt-0.5">
-                  {isTamil ? 'தமிழ்நாடு மக்கள் சேவை இயக்கம்' : 'Community Service Trust • Tamil Nadu'}
+                  {isTamil ? 'ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்' : 'Rural Integrated Development Organisation'}
                 </span>
               </div>
             </Link>
@@ -161,12 +161,12 @@ export const Footer = () => {
             <ul className="space-y-3 text-sm text-[#CFD8D0]">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#E48666] shrink-0 mt-0.5" />
-                <span>{t('contact.addressVal', 'Seva NGO Field Office, Tamil Nadu, India')}</span>
+                <span>{t('contact.addressVal', 'RIDO Field Office, Tamil Nadu, India')}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#E48666] shrink-0" />
-                <a href="mailto:contact@sevango.org" className="hover:text-white transition-colors">
-                  contact@sevango.org
+                <a href="mailto:seva2@rediffmail.com" className="hover:text-white transition-colors">
+                  seva2@rediffmail.com
                 </a>
               </li>
               <li className="flex items-center gap-2.5">
@@ -214,7 +214,7 @@ export const Footer = () => {
         {/* Bottom Copyright Strip */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#C4CEC6]">
           <p className="text-center sm:text-left">
-            &copy; {new Date().getFullYear()} {t('footer.copyright', 'Seva NGO. Dedicated to grassroots service and human dignity in Tamil Nadu.')}
+            &copy; {new Date().getFullYear()} {t('footer.copyright', 'RIDO (Rural Integrated Development Organisation). Dedicated to grassroots service in Tamil Nadu.')}
           </p>
           <span className="font-mono text-[11px] text-[#9EC1A8]">
             Reg: TN/2021/NGO-08942

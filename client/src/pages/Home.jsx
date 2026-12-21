@@ -156,7 +156,7 @@ export const Home = () => {
             <div className="lg:col-span-6 space-y-6">
               <p className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#1B3A29]">
                 <MapPin className="w-3.5 h-3.5 text-[#C2522B]" />
-                <span>{t('home.heroBadge', 'Seva NGO • Tamil Nadu')}</span>
+                <span>{t('home.heroBadge', 'RIDO • Tamil Nadu')}</span>
               </p>
 
               <h1 className="text-3xl sm:text-4xl lg:text-[2.95rem] font-extrabold text-[#1E1A16] tracking-tight leading-[1.16]">
@@ -228,7 +228,7 @@ export const Home = () => {
                     src="/images/hero-community.jpg"
                     alt={
                       isTamil
-                        ? 'புன்னகைக்கும் இந்தியக் குழந்தைகள் — சேவா தொண்டு நிறுவனம்'
+                        ? 'புன்னகைக்கும் இந்தியக் குழந்தைகள் — RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்)'
                         : 'Smiling children in a local community supported by grassroots outreach'
                     }
                     className="w-full h-full object-cover object-top"
@@ -251,7 +251,7 @@ export const Home = () => {
       </section>
 
       {/* =========================================================
-          2. ABOUT SEVA NGO
+          2. ABOUT RIDO
           Balanced two-column introduction with unique Chennai classroom photo
           ========================================================= */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

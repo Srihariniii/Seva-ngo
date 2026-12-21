@@ -1,4 +1,4 @@
-import mongoose from 'mongoose';
+﻿import mongoose from 'mongoose';
 import Donation, { DONATION_STATUSES } from '../models/Donation.js';
 import Cause from '../models/Cause.js';
 import {
@@ -47,7 +47,7 @@ export const getDonationConfig = async (req, res) => {
     data: {
       whatsappConfigured: isWhatsAppConfigured(),
       paymentMode: 'whatsapp_request',
-      organizationName: 'Seva NGO',
+      organizationName: 'RIDO',
       currency: 'INR',
       minAmount: 1,
       presetAmounts: [100, 250, 500, 1000]
@@ -109,7 +109,7 @@ export const createDonation = async (req, res, next) => {
     if (parsedAmount > 10000000) {
       return res.status(400).json({
         success: false,
-        message: 'Amount exceeds the online request limit. Please contact Seva NGO directly.'
+        message: 'Amount exceeds the online request limit. Please contact RIDO directly.'
       });
     }
 
@@ -171,7 +171,7 @@ export const createDonation = async (req, res, next) => {
     return res.status(201).json({
       success: true,
       message: whatsappConfigured
-        ? 'Your donation request has been saved as Pending. Complete your payment separately using the official details shared by Seva NGO on WhatsApp.'
+        ? 'Your donation request has been saved as Pending. Complete your payment separately using the official details shared by RIDO on WhatsApp.'
         : 'Your donation request has been saved as Pending. The official NGO WhatsApp number is not yet configured for live redirect.',
       data: {
         _id: donation._id,

@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Link } from 'react-router-dom';
 import {
   Heart,
@@ -87,7 +87,7 @@ export const About = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
             <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#C2522B]">
-              {t('about.headerPre', 'About Seva NGO')}
+              {t('about.headerPre', 'About RIDO')}
             </p>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E1A16] tracking-tight leading-tight">
               {t('about.headerTitle', 'Driven by Compassion, Guided by Community')}
@@ -110,12 +110,12 @@ export const About = () => {
               {t('about.journeyPre', 'Our Journey')}
             </p>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#1E1A16] leading-tight">
-              {t('about.storyTitle', 'The Story of Seva NGO')}
+              {t('about.storyTitle', 'The Story of RIDO')}
             </h2>
             <p className="text-[#554D45] leading-relaxed text-sm sm:text-base">
               {t(
                 'about.storyP1',
-                'Seva NGO started when a small group of volunteers and village teachers in Tamil Nadu witnessed children dropping out of primary school due to a lack of basic notebooks and midday meals. Rather than waiting for distant systems, they pooled personal funds on weekends to prepare meals and teach beneath village trees.'
+                'RIDO started when a small group of volunteers and village teachers in Tamil Nadu witnessed children dropping out of primary school due to a lack of basic notebooks and midday meals. Rather than waiting for distant systems, they pooled personal funds on weekends to prepare meals and teach beneath village trees.'
               )}
             </p>
             <p className="text-[#554D45] leading-relaxed text-sm sm:text-base">

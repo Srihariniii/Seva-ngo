@@ -1,5 +1,5 @@
 /**
- * Fail-safe, non-blocking email notification service for Seva NGO
+ * Fail-safe, non-blocking email notification service for RIDO (Rural Integrated Development Organisation)
  *
  * Guarantees that any email sending or SMTP/SSL errors do NOT block
  * or fail database operations or HTTP responses.
@@ -9,7 +9,7 @@ export const sendContactNotificationSafe = async (contactData) => {
   try {
     const smtpHost = process.env.SMTP_HOST;
     const smtpUser = process.env.SMTP_USER;
-    const adminEmail = process.env.ADMIN_EMAIL || 'admin@sevango.org';
+    const adminEmail = process.env.ADMIN_EMAIL || 'seva2@rediffmail.com';
 
     // If SMTP is not configured, record in log and exit cleanly without throwing
     if (!smtpHost || !smtpUser) {

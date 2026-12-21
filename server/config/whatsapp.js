@@ -1,5 +1,5 @@
-/**
- * WhatsApp Click-to-Chat configuration helper for Seva NGO.
+﻿/**
+ * WhatsApp Click-to-Chat configuration helper for RIDO.
  * Reads the official NGO owner's WhatsApp number exclusively from environment configuration.
  * Never invents or hardcodes a phone number.
  */
@@ -75,7 +75,7 @@ export const buildDonationWhatsAppMessage = ({
 }) => {
   const formattedAmount = Number(amount).toLocaleString('en-IN');
   const lines = [
-    'Hello Seva NGO!',
+    'Hello RIDO!',
     '',
     'I would like to make a donation to support your NGO.',
     '',

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import {
   Calendar,
@@ -150,7 +150,7 @@ export const EventDetails = () => {
               <div className="pt-6 border-t border-slate-100 flex items-center justify-between">
                 <div className="flex items-center space-x-2 text-xs text-slate-500">
                   <ShieldCheck className="w-4 h-4 text-seva-600" />
-                  <span>Organized by: {event.organizer || 'Seva NGO Volunteer Chapter'}</span>
+                  <span>Organized by: {event.organizer || 'RIDO Volunteer Chapter'}</span>
                 </div>
                 <button
                   onClick={handleShare}

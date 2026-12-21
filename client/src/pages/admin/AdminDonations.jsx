@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+﻿import React, { useState, useEffect, useCallback } from 'react';
 import {
   Search,
   RefreshCw,
@@ -219,7 +219,7 @@ export const AdminDonations = () => {
   };
 
   const buildReplyMessage = (d) =>
-    `Hello ${d.donorName}, thank you for reaching out to Seva NGO regarding your donation request of ₹${Number(
+    `Hello ${d.donorName}, thank you for reaching out to RIDO regarding your donation request of ₹${Number(
       d.amount
     ).toLocaleString('en-IN')} (Ref: ${d.transactionId}). Please reply to receive our official UPI ID / payment details.`;
 
@@ -582,7 +582,7 @@ export const AdminDonations = () => {
             <div className="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-amber-950 leading-relaxed">
               Only confirm after independently verifying that{' '}
               <strong>₹{Number(confirmTarget.amount).toLocaleString('en-IN')}</strong> from{' '}
-              <strong>{confirmTarget.donorName}</strong> has been received in Seva NGO’s bank/UPI
+              <strong>{confirmTarget.donorName}</strong> has been received in RIDO’s bank/UPI
               account.
             </div>
 

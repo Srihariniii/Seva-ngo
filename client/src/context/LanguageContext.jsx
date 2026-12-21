@@ -38,7 +38,7 @@ export const translations = {
   'common.share': { en: 'Share', ta: 'பகிர்க' },
 
   // Home Page - Hero
-  'home.heroBadge': { en: 'Seva NGO • Tamil Nadu', ta: 'சேவா தொண்டு நிறுவனம் • தமிழ்நாடு' },
+  'home.heroBadge': { en: 'RIDO • Tamil Nadu', ta: 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்) • தமிழ்நாடு' },
   'home.heroTitle': { en: 'Compassion in Action, Dignity for Every Life', ta: 'அன்பான சேவையின் மூலம் ஒவ்வொரு வாழ்விலும் மாற்றம்' },
   'home.heroDesc': { en: 'We stand alongside underserved families across Tamil Nadu through education support, nutritious meals, community health care, and dedicated volunteer action.', ta: 'கல்வி உதவி, சத்தான உணவு, சமூக சுகாதார பராமரிப்பு மற்றும் தன்னார்வலர்களின் களப்பணிகள் மூலம் தமிழ்நாட்டின் எளிய குடும்பங்களுக்குத் துணை நிற்கிறோம்.' },
   'home.heroCausesBtn': { en: 'Our Activities', ta: 'எங்கள் பணிகள்' },
@@ -63,7 +63,7 @@ export const translations = {
   'home.learnMoreBtn': { en: 'Learn More', ta: 'மேலும் அறிக' },
 
   // Home Page - About Seva & Impact Section
-  'home.aboutHeading': { en: 'About Seva NGO', ta: 'சேவா தொண்டு நிறுவனம் பற்றி' },
+  'home.aboutHeading': { en: 'About RIDO', ta: 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்) பற்றி' },
   'home.aboutDesc': { en: 'A grassroots non-governmental initiative in Tamil Nadu dedicated to human dignity, equal opportunity, and direct community support. Every contribution directly reaches those who need it most, without middlemen or administrative wastage.', ta: 'தமிழ்நாட்டின் அடிமட்ட கிராமங்களில் உண்மையான அன்போடும், சுயமரியாதையோடும் எளிய மக்களின் வாழ்வாதாரத்தை உயர்த்தும் தொண்டு இயக்கம். இடைத்தரகர்கள் இன்றி, உங்கள் உதவி நேரடியாக உரியவர்களைச் சென்றடைவதை உறுதி செய்கிறோம்.' },
   'home.impactPillar1Title': { en: 'Village Evening Study Centers', ta: 'கிராமப்புற மாலைநேர கற்றல் மையங்கள்' },
   'home.impactPillar1Desc': { en: 'Remedial coaching and school supplies for first-generation school learners.', ta: 'முதல் தலைமுறை பள்ளி மாணவர்களுக்கான இலவச கல்வி வழிகாட்டல் மற்றும் நோட்டுப் புத்தகங்கள்.' },
@@ -77,13 +77,13 @@ export const translations = {
   // Home Page - Donation Section
   'home.donateSectionTitle': { en: 'Your Support Brings Hope to Those in Need', ta: 'உங்கள் உதவியால் ஒரு புதிய விடியல் மலரட்டும்' },
   'home.donateSectionDesc': { en: 'Every rupee directly funds school kits for children, hot meals for destitute seniors, and life-saving medicines for rural health camps. Transparent, audited, and volunteer-driven.', ta: 'நீங்கள் வழங்கும் சிறிய உதவியும் ஒரு குழந்தையின் படிப்பை காக்கும், ஒரு முதியவரின் பசியைப் போக்கும். அனைத்து நன்கொடைகளும் 100% நேரடி மக்கள் நலப்பணிகளுக்கு மட்டுமே பயன்படுத்தப்படுகின்றன.' },
-  'home.donateSectionBtn': { en: 'Donate to Seva NGO', ta: 'தானம் செய்ய' },
+  'home.donateSectionBtn': { en: 'Donate to RIDO', ta: 'தானம் செய்ய' },
   'home.donateTrust': { en: '100% Direct Field Assistance • Verified Non-Profit Registry', ta: '100% நேரடி மக்கள் பயன்பாடு • வெளிப்படையான பதிவேடு' },
 
   // About Preview Section
   'home.aboutPreTitle': { en: 'Who We Are', ta: 'நாம் யார்?' },
   'home.aboutHeading': { en: 'Rooted in Community Dignity, Serving Without Compromise', ta: 'மக்களின் சுயமரியாதையில் ஊன்றிய தன்னலமற்ற சேவை' },
-  'home.aboutDesc1': { en: 'Seva NGO was founded to address critical daily needs—basic nutrition, child schooling, and preventive medicine—for families living in rural hamlets and informal settlements in Tamil Nadu.', ta: 'சேவா தொண்டு நிறுவனம், தமிழ்நாட்டில் நலிவடைந்த குடும்பங்களின் அடிப்படைத் தேவைகளான கல்வி, உணவு மற்றும் மருத்துவத்தை நேர்மையுடன் நிறைவேற்ற உருவாக்கப்பட்டது.' },
+  'home.aboutDesc1': { en: 'RIDO was founded to address critical daily needs—basic nutrition, child schooling, and preventive medicine—for families living in rural hamlets and informal settlements in Tamil Nadu.', ta: 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்), தமிழ்நாட்டில் நலிவடைந்த குடும்பங்களின் அடிப்படைத் தேவைகளான கல்வி, உணவு மற்றும் மருத்துவத்தை நேர்மையுடன் நிறைவேற்ற உருவாக்கப்பட்டது.' },
   'home.aboutDesc2': { en: 'Rather than distant charity, we work hand-in-hand with local teachers, village panchayats, and youth collectives to build long-term pathways out of poverty.', ta: 'விளம்பர நோக்கின்றி, ஊர் பெரியவர்கள் மற்றும் ஆசிரியர்களுடன் கைகோர்த்து, எளியோரின் நிலையான முன்னேற்றத்திற்காக உழைக்கிறோம்.' },
   'home.aboutP1Title': { en: 'Education First', ta: 'கல்விக்கு முன்னுரிமை' },
   'home.aboutP1Desc': { en: 'After-school study centers, school kits, and learning supplies for village children.', ta: 'கிராமப்புறங்களில் மாலைநேர கல்வி மையங்கள் மற்றும் நோட்டு புத்தகங்கள் வழங்கல்.' },
@@ -108,7 +108,7 @@ export const translations = {
   'home.ctaHeading': { en: 'Real Change Happens When Good People Come Together', ta: 'நல்ல மனிதர்கள் ஒன்றிணையும் போது நன்மைகள் மலர்கின்றன' },
   'home.ctaDesc': { en: 'Whether you donate ₹500 or volunteer a few hours on a weekend, your contribution directly touches a life in need in Tamil Nadu.', ta: 'நீங்கள் வழங்கும் சிறு தொகையோ அல்லது வார இறுதியில் செலவிடும் சில மணிநேரங்களோ, ஒரு எளிய குடும்பத்தின் வாழ்வில் மறுமலர்ச்சியை ஏற்படுத்தும்.' },
   'home.ctaVolunteerBtn': { en: 'Become a Volunteer', ta: 'தன்னார்வலராக இணைய' },
-  'home.ctaDonateBtn': { en: 'Donate to Seva NGO', ta: 'நன்கொடை அளியுங்கள்' },
+  'home.ctaDonateBtn': { en: 'Donate to RIDO', ta: 'நன்கொடை அளியுங்கள்' },
 
   // Causes Page
   'causes.headerPre': { en: 'Ground Impact Programs', ta: 'நேரடி மக்கள் நலப்பணிகள்' },
@@ -174,7 +174,7 @@ export const translations = {
   'donate.grantsNote': { en: 'For institutional partnerships, contact us directly.', ta: 'நிறுவன உதவிகளுக்கு எங்களை நேரடியாக தொடர்பு கொள்ளவும்.' },
   'donate.receiptTitle': { en: 'Donation Receipt Summary', ta: 'நன்கொடை ரசீது சுருக்கம்' },
   'donate.thankYou': { en: 'Thank You For Your Support!', ta: 'சேவா தொண்டு நிறுவனத்திற்கு ஆதரவளித்தமைக்கு நன்றி!' },
-  'donate.savedNote': { en: 'Your donation record has been saved in the Seva NGO database.', ta: 'உங்கள் நன்கொடை பதிவு செய்யப்பட்டது.' },
+  'donate.savedNote': { en: 'Your donation record has been saved in the RIDO database.', ta: 'உங்கள் நன்கொடை பதிவு செய்யப்பட்டது.' },
   'donate.txnId': { en: 'Transaction ID:', ta: 'பரிவர்த்தனை எண்:' },
   'donate.allocated': { en: 'Allocated Cause:', ta: 'ஒதுக்கப்பட்ட திட்டம்:' },
   'donate.status': { en: 'Status:', ta: 'நிலை:' },
@@ -187,12 +187,12 @@ export const translations = {
   'donate.errGeneral': { en: 'Failed to process donation order. Please try again.', ta: 'நன்கொடை பதிவில் பிழை ஏற்பட்டது. மீண்டும் முயற்சிக்கவும்.' },
 
   // About Page
-  'about.headerPre': { en: 'About Seva NGO', ta: 'சேவா தொண்டு நிறுவனம்' },
+  'about.headerPre': { en: 'About RIDO', ta: 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்)' },
   'about.headerTitle': { en: 'Driven by Compassion, Guided by Community', ta: 'கருணையால் வழிநடத்தப்பட்டு, மக்களுக்காக உழைக்கிறோம்' },
   'about.headerDesc': { en: 'We are a dedicated non-governmental collective working on the ground across Tamil Nadu to provide equal access to education, nutritious food, healthcare, and human dignity.', ta: 'தமிழ்நாட்டில் எளிய மக்களின் கல்வி, உணவு மற்றும் மருத்துவத் தேவைகளுக்காக அர்ப்பணிப்புடன் உழைக்கும் தன்னார்வலர்களின் கூட்டமைப்பு.' },
   'about.journeyPre': { en: 'Our Journey', ta: 'எங்கள் பயணம்' },
-  'about.storyTitle': { en: 'The Story of Seva NGO', ta: 'சேவா தொண்டு நிறுவனத்தின் வரலாறு' },
-  'about.storyP1': { en: 'Seva NGO started when a small group of volunteers and village teachers in Tamil Nadu witnessed children dropping out of primary school due to a lack of basic notebooks and midday meals. Rather than waiting for distant systems, they pooled personal funds on weekends to prepare meals and teach beneath village trees.', ta: 'தமிழ்நாட்டில் அடிப்படைப் பொருட்கள் மற்றும் உணவின்றி குழந்தைகள் பள்ளியை விட்டு விலகுவதைக் கண்ட ஆசிரியர்களும் நண்பர்களும் ஒன்றிணைந்து இச்சேவையைத் தொடங்கினர். மரத்தடியில் இலவச மாலைநேர வகுப்புகள் மற்றும் உணவு வழங்கல் மூலம் இப்பயணம் தொடங்கியது.' },
+  'about.storyTitle': { en: 'The Story of RIDO', ta: 'சேவா தொண்டு நிறுவனத்தின் வரலாறு' },
+  'about.storyP1': { en: 'RIDO (Rural Integrated Development Organisation) started when a small group of volunteers and village teachers in Tamil Nadu witnessed children dropping out of primary school due to a lack of basic notebooks and midday meals. Rather than waiting for distant systems, they pooled personal funds on weekends to prepare meals and teach beneath village trees.', ta: 'தமிழ்நாட்டில் அடிப்படைப் பொருட்கள் மற்றும் உணவின்றி குழந்தைகள் பள்ளியை விட்டு விலகுவதைக் கண்ட ஆசிரியர்களும் நண்பர்களும் ஒன்றிணைந்து RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்) சேவையைத் தொடங்கினர். மரத்தடியில் இலவச மாலைநேர வகுப்புகள் மற்றும் உணவு வழங்கல் மூலம் இப்பயணம் தொடங்கியது.' },
   'about.storyP2': { en: 'Over time, that modest weekend effort evolved into a registered network of educators, physicians, college students, and generous citizens united by a single conviction: every human being deserves a chance to live with respect and self-reliance.', ta: 'இன்று பல கிராமப்புற பகுதிகள் மற்றும் எளிய குடியிருப்புகளில் வாழும் மக்களுக்கு வாழ்வாதார நம்பிக்கையாக இது வளர்ந்துள்ளது.' },
   'about.regNotice': { en: 'Official non-profit society registration & filings: TN/2021/NGO-08942.', ta: 'பதிவுபெற்ற அறக்கட்டளை எண்: TN/2021/NGO-08942.' },
   'about.missionTitle': { en: 'Our Mission', ta: 'நமது நோக்கம்' },
@@ -230,7 +230,7 @@ export const translations = {
 
   // Volunteer Page
   'volunteer.headerPre': { en: 'Join The Movement', ta: 'எங்களுடன் இணையுங்கள்' },
-  'volunteer.headerTitle': { en: 'Become a Seva Volunteer', ta: 'சேவா தன்னார்வலராக இணையுங்கள்' },
+  'volunteer.headerTitle': { en: 'Become a RIDO Volunteer', ta: 'RIDO தன்னார்வலராக இணையுங்கள்' },
   'volunteer.headerDesc': { en: 'Your dedication, time, and heart create immediate, life-changing ripples. Complete the registration below.', ta: 'உங்கள் நேரம் மற்றும் அர்ப்பணிப்பு எளிய மக்களின் வாழ்வில் ஒளியூட்டும். கீழே உள்ள படிவத்தை பூர்த்தி செய்து இணையுங்கள்.' },
   'volunteer.formTitle': { en: 'Volunteer Registration Form', ta: 'தன்னார்வலர் பதிவு படிவம்' },
   'volunteer.name': { en: 'Full Name *', ta: 'முழுப் பெயர் *' },
@@ -248,7 +248,7 @@ export const translations = {
 
   // Contact Page
   'contact.headerPre': { en: 'We Are Here For You', ta: 'எங்களைத் தொடர்பு கொள்ள' },
-  'contact.headerTitle': { en: 'Contact Seva NGO', ta: 'சேவா தொண்டு நிறுவனம் தொடர்பு' },
+  'contact.headerTitle': { en: 'Contact RIDO', ta: 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்) தொடர்பு' },
   'contact.headerDesc': { en: 'Have questions about our field initiatives or want to visit our centers in Tamil Nadu? Reach out anytime.', ta: 'எங்கள் களப்பணிகள் பற்றிய விபரங்கள் அறிய அல்லது மையங்களை பார்வையிட எப்போது வேண்டுமானாலும் தொடர்பு கொள்ளலாம்.' },
   'contact.formTitle': { en: 'Send a Message', ta: 'செய்தி அனுப்புக' },
   'contact.name': { en: 'Your Name *', ta: 'உங்கள் பெயர் *' },
@@ -260,9 +260,9 @@ export const translations = {
   'contact.sending': { en: 'Sending...', ta: 'அனுப்பப்படுகிறது...' },
   'contact.sentSuccess': { en: 'Thank you! Your message has been received.', ta: 'நன்றி! உங்கள் செய்தி பெறப்பட்டது.' },
   'contact.office': { en: 'Field Office', ta: 'கள அலுவலகம்' },
-  'contact.addressVal': { en: 'Seva NGO Field Office, Tamil Nadu, India', ta: 'சேவா தொண்டு நிறுவனம் கள அலுவலகம், தமிழ்நாடு, இந்தியா' },
+  'contact.addressVal': { en: 'RIDO Field Office, Tamil Nadu, India', ta: 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்) கள அலுவலகம், தமிழ்நாடு, இந்தியா' },
   'contact.phoneVal': { en: '', ta: '' },
-  'contact.emailVal': { en: 'contact@sevango.org', ta: 'contact@sevango.org' },
+  'contact.emailVal': { en: 'seva2@rediffmail.com', ta: 'seva2@rediffmail.com' },
   'contact.hours': { en: 'Working Hours', ta: 'பணி நேரம்' },
   'contact.hoursVal': { en: 'Mon - Sat: 9:00 AM - 6:00 PM', ta: 'திங்கள் - சனி: காலை 9:00 - மாலை 6:00' },
 
@@ -273,7 +273,7 @@ export const translations = {
   'footer.contact': { en: 'Contact Info', ta: 'தொடர்பு விபரங்கள்' },
   'footer.adminPortal': { en: 'Admin Portal', ta: 'நிர்வாக தளம்' },
   'footer.registration': { en: 'Registered Non-Profit Trust: TN/2021/NGO-08942', ta: 'பதிவுபெற்ற அறக்கட்டளை எண்: TN/2021/NGO-08942' },
-  'footer.copyright': { en: 'Seva NGO. Dedicated to grassroots service and human dignity in Tamil Nadu.', ta: 'சேவா தொண்டு நிறுவனம். மனித நேயத்திற்கும் மக்கள் சேவைக்கும் அர்ப்பணிக்கப்பட்டது.' },
+  'footer.copyright': { en: 'RIDO. Dedicated to grassroots service and human dignity in Tamil Nadu.', ta: 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்). மனித நேயத்திற்கும் மக்கள் சேவைக்கும் அர்ப்பணிக்கப்பட்டது.' },
   'footer.rights': { en: 'All rights reserved.', ta: 'அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.' }
 };
 

@@ -287,8 +287,8 @@ export const Donate = () => {
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-bark-900 tracking-tight font-serif-heading">
               {isTamil
-                ? 'சேவா தொண்டு நிறுவனத்தின் நற்பணிகளுக்கு துணை நில்லுங்கள்'
-                : 'Support Seva NGO’s Grassroots Work'}
+                ? 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்) நற்பணிகளுக்கு துணை நில்லுங்கள்'
+                : 'Support RIDO’s Grassroots Work'}
             </h1>
 
             <p className="text-base sm:text-lg text-bark-600 leading-relaxed font-normal">
@@ -340,7 +340,7 @@ export const Donate = () => {
               <p className="text-red-800 leading-relaxed">
                 {isTamil
                   ? 'தற்போது நன்கொடை கோரிக்கை சேவையுடன் இணைக்க முடியவில்லை. தயவுசெய்து சிறிது நேரம் கழித்து மீண்டும் முயற்சிக்கவும்.'
-                  : 'We could not connect to the Seva NGO backend right now. Please ensure the server is running and refresh the page before submitting a request.'}
+                  : 'We could not connect to the RIDO backend right now. Please ensure the server is running and refresh the page before submitting a request.'}
               </p>
             </div>
           </div>
@@ -605,7 +605,7 @@ export const Donate = () => {
                     placeholder={
                       isTamil
                         ? 'உங்கள் வாழ்த்துகள் அல்லது குறிப்பிட்ட நோக்கத்தை பதிவிடவும்...'
-                        : 'Share a note, dedication, or question for Seva NGO...'
+                        : 'Share a note, dedication, or question for RIDO...'
                     }
                     value={message}
                     onChange={(e) => {
@@ -853,8 +853,8 @@ export const Donate = () => {
               <Clock className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
               <p className="leading-relaxed">
                 {isTamil
-                  ? 'இது ஒரு நன்கொடை கோரிக்கை மட்டுமே. உங்கள் கட்டணம் இப்போது முழுமையடையாது. வாட்ஸ்அப்பில் சேவா தொண்டு நிறுவனம் பகிரும் அதிகாரப்பூர்வ UPI ID / இணைப்பு வழியாக தனியாக பணம் செலுத்த வேண்டும்.'
-                  : 'This does NOT complete your payment. Your request will be saved as Pending, and you will need to complete payment separately using the official UPI ID or payment link shared by Seva NGO on WhatsApp.'}
+                  ? 'இது ஒரு நன்கொடை கோரிக்கை மட்டுமே. உங்கள் கட்டணம் இப்போது முழுமையடையாது. வாட்ஸ்அப்பில் RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்) பகிரும் அதிகாரப்பூர்வ UPI ID / இணைப்பு வழியாக தனியாக பணம் செலுத்த வேண்டும்.'
+                  : 'This does NOT complete your payment. Your request will be saved as Pending, and you will need to complete payment separately using the official UPI ID or payment link shared by RIDO on WhatsApp.'}
               </p>
             </div>
 
@@ -954,7 +954,7 @@ export const Donate = () => {
               <p className="text-xs text-bark-600 leading-relaxed max-w-md mx-auto">
                 {isTamil
                   ? 'நன்றி! உங்கள் நன்கொடை இன்னும் முழுமையடையவில்லை. வாட்ஸ்அப்பில் பகிரப்படும் அதிகாரப்பூர்வ கட்டண விபரங்கள் மூலம் பணம் செலுத்தவும்.'
-                  : 'Thank you for your intention to support Seva NGO. Your donation is NOT completed yet — please complete payment separately using the official UPI ID or payment link shared by the NGO owner.'}
+                  : 'Thank you for your intention to support RIDO. Your donation is NOT completed yet — please complete payment separately using the official UPI ID or payment link shared by the NGO owner.'}
               </p>
             </div>
 

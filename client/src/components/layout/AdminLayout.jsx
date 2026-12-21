@@ -57,7 +57,7 @@ export const AdminLayout = () => {
           <div className="w-8 h-8 rounded-lg bg-seva-600 flex items-center justify-center">
             <ShieldAlert className="w-4 h-4 text-white" />
           </div>
-          <span className="font-bold text-base">Seva Admin</span>
+          <span className="font-bold text-base">RIDO Admin</span>
         </div>
         <button
           onClick={() => setSidebarOpen(!sidebarOpen)}
@@ -89,7 +89,7 @@ export const AdminLayout = () => {
                 <ShieldAlert className="w-5 h-5 text-white" />
               </div>
               <div>
-                <span className="text-lg font-bold text-white block leading-tight">Seva NGO</span>
+                <span className="text-lg font-bold text-white block leading-tight">RIDO</span>
                 <span className="text-[11px] text-emerald-400 font-medium block">Control Center</span>
               </div>
             </Link>
@@ -128,7 +128,7 @@ export const AdminLayout = () => {
             </div>
             <div className="overflow-hidden text-xs">
               <p className="font-semibold text-white truncate">{admin?.name || 'Administrator'}</p>
-              <p className="text-slate-400 truncate">{admin?.email || 'admin@sevango.org'}</p>
+              <p className="text-slate-400 truncate">{admin?.email || 'seva2@rediffmail.com'}</p>
             </div>
           </div>
 

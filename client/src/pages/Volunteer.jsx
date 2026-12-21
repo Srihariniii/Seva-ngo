@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import {
   Users,
   CheckCircle,
@@ -328,7 +328,7 @@ export const Volunteer = () => {
           <div className="lg:col-span-5 space-y-4">
             <div className="bg-[#FAF9F5] p-6 sm:p-7 rounded-xl border border-stone-300 space-y-4">
               <h3 className="text-base font-bold text-stone-900">
-                {isTamil ? 'ஏன் தன்னார்வலராக இணைய வேண்டும்?' : 'Why Serve with Seva NGO?'}
+                {isTamil ? 'ஏன் தன்னார்வலராக இணைய வேண்டும்?' : 'Why Serve with RIDO?'}
               </h3>
 
               <div className="space-y-3 text-xs sm:text-sm text-stone-700">

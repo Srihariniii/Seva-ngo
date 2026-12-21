@@ -1,4 +1,4 @@
-import mongoose from 'mongoose';
+﻿import mongoose from 'mongoose';
 const eventSchema = new mongoose.Schema(
   {
     title: {
@@ -43,7 +43,7 @@ const eventSchema = new mongoose.Schema(
     },
     organizer: {
       type: String,
-      default: 'Seva NGO Team'
+      default: 'RIDO Team'
     },
     registrationInfo: {
       type: String,

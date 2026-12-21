@@ -47,8 +47,8 @@ export const validateDonationForm = ({ donorName, phone, amount, message }, isTa
       : 'Donation amount must be greater than ₹0.';
   } else if (parsedAmount > 10000000) {
     errors.amount = isTamil
-      ? 'பெரிய தொகைகளுக்கு சேவா தொண்டு நிறுவனத்தை நேரடியாக தொடர்பு கொள்ளவும்.'
-      : 'Amount exceeds the single-request limit. Please contact Seva NGO directly.';
+      ? 'பெரிய தொகைகளுக்கு RIDO நிறுவனத்தை நேரடியாக தொடர்பு கொள்ளவும்.'
+      : 'Amount exceeds the single-request limit. Please contact RIDO directly.';
   }
 
   const trimmedMessage = typeof message === 'string' ? message.trim() : '';
@@ -80,7 +80,7 @@ export const buildWhatsAppMessagePreview = ({
 }) => {
   const formattedAmount = Number(amount || 0).toLocaleString('en-IN');
   const lines = [
-    'Hello Seva NGO!',
+    'Hello RIDO!',
     '',
     'I would like to make a donation to support your NGO.',
     '',

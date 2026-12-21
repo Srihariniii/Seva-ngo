@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+﻿import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   HeartHandshake,
@@ -96,7 +96,7 @@ export const AdminDashboard = () => {
             Administration Dashboard
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 mt-1">
-            Real-time management overview of Seva NGO database records and field drives.
+            Real-time management overview of RIDO database records and field drives.
           </p>
         </div>
 
