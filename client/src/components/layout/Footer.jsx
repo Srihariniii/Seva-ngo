@@ -161,7 +161,7 @@ export const Footer = () => {
             <ul className="space-y-3 text-sm text-[#CFD8D0]">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#E48666] shrink-0 mt-0.5" />
-                <span>{t('contact.addressVal', 'RIDO Field Office, Tamil Nadu, India')}</span>
+                <span>{t('contact.addressVal', 'Sevagram, Morappur, Dharmapuri District, Tamil Nadu, India.')}</span>
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#E48666] shrink-0" />

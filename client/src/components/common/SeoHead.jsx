@@ -1,7 +1,7 @@
 ﻿import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
-const SITE_URL = 'https://www.sevangofoundation.org';
+const SITE_URL = 'https://rido-ngo.vercel.app';
 
 const ROUTE_META = {
   '/': {

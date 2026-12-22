@@ -260,7 +260,7 @@ export const translations = {
   'contact.sending': { en: 'Sending...', ta: 'அனுப்பப்படுகிறது...' },
   'contact.sentSuccess': { en: 'Thank you! Your message has been received.', ta: 'நன்றி! உங்கள் செய்தி பெறப்பட்டது.' },
   'contact.office': { en: 'Field Office', ta: 'கள அலுவலகம்' },
-  'contact.addressVal': { en: 'RIDO Field Office, Tamil Nadu, India', ta: 'RIDO (ஊரக ஒருங்கிணைந்த மேம்பாட்டு நிறுவனம்) கள அலுவலகம், தமிழ்நாடு, இந்தியா' },
+  'contact.addressVal': { en: 'Sevagram, Morappur, Dharmapuri District, Tamil Nadu, India.', ta: 'சேவாகிராம், மொரப்பூர், தருமபுரி மாவட்டம், தமிழ்நாடு, இந்தியா.' },
   'contact.phoneVal': { en: '', ta: '' },
   'contact.emailVal': { en: 'seva2@rediffmail.com', ta: 'seva2@rediffmail.com' },
   'contact.hours': { en: 'Working Hours', ta: 'பணி நேரம்' },

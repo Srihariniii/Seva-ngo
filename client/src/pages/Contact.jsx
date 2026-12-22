@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import {
   Mail,
   Phone,
@@ -8,7 +8,8 @@ import {
   CheckCircle,
   AlertCircle,
   Sparkles,
-  HelpCircle
+  HelpCircle,
+  ExternalLink
 } from 'lucide-react';
 import { contactApi } from '../services/api';
 import { useLanguage } from '../context/LanguageContext';
@@ -128,9 +129,18 @@ export const Contact = () => {
                     <strong className="block text-stone-900 font-semibold">
                       {isTamil ? 'மைய அலுவலகம்' : 'Field Office'}
                     </strong>
-                    <span className="text-stone-600">
-                      {t('contact.addressVal', 'RIDO Field Office, Tamil Nadu, India')}
+                    <span className="text-stone-600 block leading-relaxed">
+                      {t('contact.addressVal', 'Sevagram, Morappur, Dharmapuri District, Tamil Nadu, India.')}
                     </span>
+                    <a
+                      href="https://www.google.com/maps/search/?api=1&query=Sevagram%2C%20Morappur%2C%20Dharmapuri%20District%2C%20Tamil%20Nadu%2C%20India"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center space-x-1 text-xs font-semibold text-[#2F5237] hover:text-[#1F3A26] hover:underline mt-1.5"
+                    >
+                      <span>{isTamil ? 'Google Maps-இல் காண்க' : 'View on Google Maps'}</span>
+                      <ExternalLink className="w-3.5 h-3.5" />
+                    </a>
                   </div>
                 </div>
 
