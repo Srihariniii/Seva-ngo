@@ -25,9 +25,9 @@ const ROUTE_META = {
       'Discover RIDO’s ongoing community programs supporting children, elders, and families across Tamil Nadu.'
   },
   '/events': {
-    title: 'Events & Drives | RIDO',
+    title: 'Community Events & Volunteer Drives | RIDO Tamil Nadu',
     description:
-      'Join upcoming RIDO health camps, food distribution drives, education kits, and tree plantation events.'
+      'Explore RIDO (Rural Integrated Development Organisation) community events, volunteer drives, educational activities, healthcare initiatives, and social welfare programmes in Dharmapuri District, Tamil Nadu.'
   },
   '/volunteer': {
     title: 'Become a Volunteer | RIDO',
