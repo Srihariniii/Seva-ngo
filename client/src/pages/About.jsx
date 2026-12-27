@@ -125,14 +125,22 @@ export const About = () => {
               )}
             </p>
 
-            <div className="p-4 rounded-xl bg-[#F2ECE3] border border-[#DDD4C6] text-xs text-[#4A433C] leading-relaxed">
-              <strong className="text-[#1B3A29]">
-                {isTamil ? 'அதிகாரப்பூர்வ பதிவு எண்:' : 'Official Registration:'}
-              </strong>{' '}
-              <span className="font-mono font-semibold text-[#1E1A16]">
-                TN/2021/NGO-08942
-              </span>{' '}
-              ({isTamil ? 'தமிழ்நாடு பதிவுபெற்ற அறக்கட்டளை' : 'Registered Non-Profit Trust, Tamil Nadu'})
+            <div className="p-4 rounded-xl bg-[#F2ECE3] border border-[#DDD4C6] text-xs text-[#4A433C] leading-relaxed space-y-1.5">
+              <p>
+                <strong className="text-[#1B3A29]">
+                  {isTamil ? 'அதிகாரப்பூர்வ பதிவு எண்:' : 'Official Registration:'}
+                </strong>{' '}
+                <span className="font-mono font-semibold text-[#1E1A16]">
+                  TN/2021/NGO-08942
+                </span>{' '}
+                ({isTamil ? 'தமிழ்நாடு பதிவுபெற்ற அறக்கட்டளை' : 'Registered Non-Profit Trust, Tamil Nadu'})
+              </p>
+              <p>
+                <strong className="text-[#1B3A29]">
+                  {isTamil ? 'முகவரி:' : 'Official Address:'}
+                </strong>{' '}
+                <span>{t('contact.addressVal', 'Sevagram, Morappur, Dharmapuri District, Tamil Nadu, India.')}</span>
+              </p>
             </div>
           </div>
 

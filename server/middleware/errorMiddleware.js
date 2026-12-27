@@ -5,8 +5,10 @@ export const notFound = (req, res, next) => {
 };
 
 export const errorHandler = (err, req, res, next) => {
-  let statusCode = res.statusCode === 200 ? 500 : res.statusCode;
+  let statusCode = err.statusCode || (res.statusCode === 200 ? 500 : res.statusCode);
   let message = err.message || 'Internal Server Error';
+
+  console.error(`[API Error] ${req.method} ${req.originalUrl} -> ${statusCode}: ${message}`);
 
   // Mongoose CastError (bad ObjectId)
   if (err.name === 'CastError' && err.kind === 'ObjectId') {

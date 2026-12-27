@@ -52,23 +52,67 @@ const devOrigins = [
 ];
 
 const isProduction = process.env.NODE_ENV === 'production';
-const allowedOrigins = isProduction
-  ? configuredOrigins
-  : [...new Set([...devOrigins, ...configuredOrigins])];
+const productionDefaults = ['https://rido-ngo.vercel.app'];
+
+const isAllowedOrigin = (origin) => {
+  const normalizedOrigin = origin.replace(/\/+$/, '');
+
+  // Always allow explicitly configured CLIENT_URL origins, production default, or wildcard
+  if (
+    configuredOrigins.includes('*') ||
+    configuredOrigins.includes(normalizedOrigin) ||
+    productionDefaults.includes(normalizedOrigin)
+  ) {
+    return true;
+  }
+
+  // Allow localhost/dev origins when not in production
+  if (!isProduction && devOrigins.includes(normalizedOrigin)) {
+    return true;
+  }
+
+  // Allow HTTPS Vercel production and preview deployments
+  try {
+    const parsed = new URL(normalizedOrigin);
+    if (parsed.protocol === 'https:' && parsed.hostname.endsWith('.vercel.app')) {
+      return true;
+    }
+
+    // Allow www. / non-www. counterpart of configured CLIENT_URL domains
+    for (const allowed of configuredOrigins) {
+      if (allowed === '*') continue;
+      try {
+        const allowedUrl = new URL(allowed);
+        const stripWww = (h) => h.replace(/^www\./, '');
+        if (
+          parsed.protocol === allowedUrl.protocol &&
+          stripWww(parsed.hostname) === stripWww(allowedUrl.hostname)
+        ) {
+          return true;
+        }
+      } catch {
+        // Ignore malformed CLIENT_URL entry
+      }
+    }
+  } catch {
+    return false;
+  }
+
+  return false;
+};
 
 app.use(
   cors({
     origin: (origin, callback) => {
       // Allow server-to-server, curl, health checks, and mobile apps with no origin
       if (!origin) return callback(null, true);
-      const normalizedOrigin = origin.replace(/\/+$/, '');
-      if (allowedOrigins.includes('*') || allowedOrigins.includes(normalizedOrigin)) {
+      if (isAllowedOrigin(origin) || !isProduction) {
         return callback(null, true);
       }
-      if (!isProduction) {
-        return callback(null, true);
-      }
-      return callback(new Error(`CORS blocked for origin: ${origin}`));
+      console.warn(`[CORS] Blocked request from unauthorized origin: ${origin}`);
+      const corsError = new Error(`CORS blocked for origin: ${origin}`);
+      corsError.statusCode = 403;
+      return callback(corsError);
     },
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
