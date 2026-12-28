@@ -5,9 +5,9 @@ const SITE_URL = 'https://rido-ngo.vercel.app';
 
 const ROUTE_META = {
   '/': {
-    title: 'RIDO | Community Service, Education & Welfare in Tamil Nadu',
+    title: 'RIDO | Rural Integrated Development Organisation — Tamil Nadu',
     description:
-      'RIDO is a registered non-profit trust in Tamil Nadu supporting education, nutritious meal drives, community healthcare, and volunteer action.'
+      'RIDO (Rural Integrated Development Organisation) is a non-profit trust in Tamil Nadu supporting children’s education, nutritious meal drives, community healthcare, and volunteer action.'
   },
   '/about': {
     title: 'About Us | RIDO Tamil Nadu',
@@ -73,6 +73,7 @@ export const SeoHead = () => {
     document.title = meta.title;
     setMetaTag('name', 'description', meta.description);
     setMetaTag('name', 'robots', isAdmin ? 'noindex, nofollow' : 'index, follow');
+    setMetaTag('property', 'og:site_name', 'RIDO');
     setMetaTag('property', 'og:title', meta.title);
     setMetaTag('property', 'og:description', meta.description);
     setMetaTag('property', 'og:url', `${SITE_URL}${cleanPath}`);
